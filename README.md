@@ -233,9 +233,9 @@ All members contributed equally to the project. Work was split as follows:
 
 | Member | Main contributions |
 |---|---|
-| Sedra Massalha | Data collection and dataset build (`src/build_dataset.py`), sample selection, codebook |
-| Danya Alshurafa | Exploratory data analysis, outcome and predictor visualisations, handling missing data |
-| Ahmed Hakim | Modelling, baselines and evaluation, interpretable ML (permutation importance, PDPs) |
+| Ahmed Hakim | Data collection and dataset build (`src/build_dataset.py`), sample selection, codebook |
+| Danya Alshurafa |Modelling , outcome and predictor visualisations, handling missing data |
+| Sedra Massalha | Exploratory data analysis, baselines and evaluation, interpretable ML (permutation importance, PDPs) |
 
 All members wrote and reviewed the report sections that cover their part, and worked together on the introduction, discussion and presentations.
 
