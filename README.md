@@ -229,7 +229,7 @@ All other columns are complete. The notebook explains how each gap is handled.
 
 ## Team
 
-All three members contributed equally to the project. Work was split as follows:
+All members contributed equally to the project. Work was split as follows:
 
 | Member | Main contributions |
 |---|---|
