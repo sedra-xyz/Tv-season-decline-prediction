@@ -155,12 +155,18 @@
   },
   "figures": [
     "figures/ablation.png",
+    "figures/bootstrap.png",
     "figures/confusion_pr.png",
     "figures/correlations.png",
+    "figures/missing_genre_writers.png",
+    "figures/model_comparison.png",
     "figures/outcome.png",
     "figures/pdp.png",
     "figures/permutation_importance.png",
-    "figures/predictors.png"
+    "figures/predictors.png",
+    "figures/regression_to_mean.png",
+    "figures/risk_deciles.png",
+    "figures/show_trajectories.png"
   ],
   "pdp_image": "figures/pdp.png"
 }

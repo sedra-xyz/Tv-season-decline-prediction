@@ -19,6 +19,60 @@ The full write-up is the Jupyter notebook `report.ipynb`, which runs top to bott
 
 On the test seasons (2019–2026), the best model, gradient boosting, reaches an **F1 of 0.467** for the decline class (precision 0.349, recall 0.702, average precision 0.390). That beats both baselines: always predicting "no decline" (F1 0.00) and "predict a decline from season 3 on" (F1 0.430). Adding the behind-the-scenes predictors to the other groups raises average precision from 0.368 to 0.390. See `results/test_metrics.csv` and `results/ablation.csv`, and the report for the full discussion.
 
+## Figures
+
+All charts are produced by `report.ipynb` and saved in `figures/`.
+
+### What a decline looks like
+Season averages for six well-known shows; red points are seasons labelled as a decline.
+
+![Season trajectories](figures/show_trajectories.png)
+
+### The outcome
+Rating changes, decline rate by season number, and decline rate by year (test years shaded).
+
+![Outcome](figures/outcome.png)
+
+### Early warning signs in the raw data
+Seasons after a very highly rated season decline more often (regression to the mean).
+
+![Regression to the mean](figures/regression_to_mean.png)
+
+Selected predictors split by outcome, including cast departures and gaps between seasons.
+
+![Predictors](figures/predictors.png)
+
+### Model performance on 2019–2026 test seasons
+Precision, recall and F1 for both baselines and the three models.
+
+![Model comparison](figures/model_comparison.png)
+
+Confusion matrix of the final model and precision-recall curves.
+
+![Confusion matrix and precision-recall curves](figures/confusion_pr.png)
+
+Actual decline rate by the model's risk decile: the riskiest tenth declines 45.6% of the time against 28.0% overall.
+
+![Risk deciles](figures/risk_deciles.png)
+
+### Does behind-the-scenes information help?
+Average precision as predictor groups are added, and the series-level bootstrap of the gain.
+
+![Ablation](figures/ablation.png)
+
+![Bootstrap](figures/bootstrap.png)
+
+### Which signals matter
+Permutation importance and partial dependence plots for the top predictors.
+
+![Permutation importance](figures/permutation_importance.png)
+
+![Partial dependence](figures/pdp.png)
+
+### More exploratory charts
+- [Correlations between predictors and the outcome](figures/correlations.png)
+- [Missing values, decline rate by genre, and by writer continuity](figures/missing_genre_writers.png)
+
 ## Repository structure
 
 ```
@@ -31,7 +85,7 @@ On the test seasons (2019–2026), the best model, gradient boosting, reaches an
 │   └── tv_seasons.csv        Season-level dataset (one row per season)
 ├── src/
 │   └── build_dataset.py      Builds data/tv_seasons.csv from the raw IMDb files
-├── figures/                  Charts written by the notebook (7 PNGs)
+├── figures/                  Charts written by the notebook (13 PNGs)
 └── results/                  Tables written by the notebook
     ├── results.json          Headline numbers used in the report text
     ├── test_metrics.csv      Test-set metrics for the baselines and each model
