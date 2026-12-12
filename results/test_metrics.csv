@@ -1,0 +1,6 @@
+Model,Accuracy,Precision,Recall,F1,Avg precision,ROC AUC,Threshold,CV F1 (train)
+Baseline: always 'no decline',0.7204,0.0,0.0,0.0,,,,
+Baseline: decline from season 3 on,0.3883,0.2905,0.8237,0.4296,,,,
+Logistic regression,0.5242,0.3279,0.6689,0.4401,0.3568,0.6001,0.4605,0.3807
+Random forest,0.6053,0.3667,0.5667,0.4453,0.3924,0.6373,0.4769,0.3952
+Gradient boosting,0.5514,0.3495,0.7018,0.4666,0.3895,0.6307,0.4664,0.3994

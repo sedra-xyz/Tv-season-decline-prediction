@@ -1,0 +1,24 @@
+# Raw IMDb downloads (about 1.2 GB, rebuilt with src/build_dataset.py)
+raw/
+*.tsv.gz
+
+# Slides are not finalized yet; remove these lines when you want to add them
+presentation/
+*.pptx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

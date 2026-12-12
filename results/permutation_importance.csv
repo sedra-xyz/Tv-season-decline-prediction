@@ -1,0 +1,23 @@
+feature,mean,sd,label,group
+prev_rating_change,0.03089,0.00656,Rating change two seasons ago to last,Past ratings
+main_cast_lost,0.02978,0.0059,Main cast members lost,Behind the scenes
+prev_avg_rating,0.02698,0.00596,Last season's avg rating,Past ratings
+writers_returning_share,0.00616,0.0036,Share of writers returning,Behind the scenes
+prev_rating_sd,0.00485,0.00452,Rating spread last season,Past ratings
+series_start_year,0.00437,0.00386,Series start year,Format and schedule
+runtime_change,0.00383,0.00269,Change in episode length,Format and schedule
+prev_trend,0.00381,0.00305,Trend within last season,Past ratings
+season_number,0.00318,0.00471,Season number,Format and schedule
+prev_finale_gap,0.00291,0.00251,Last finale vs season avg,Past ratings
+prev_votes_change,0.0026,0.00544,Change in votes per episode (log),Audience engagement
+episodes_change,0.00216,0.00225,Change in episode count,Format and schedule
+years_since_prev,0.00183,0.00281,Years since last season,Format and schedule
+directors_returning_share,0.00177,0.00087,Share of directors returning,Behind the scenes
+new_writers,0.001,0.00098,Writers new to the series,Behind the scenes
+head_writer_share,0.00041,0.00057,Episodes by original head writers,Behind the scenes
+is_animation,-0.00017,0.00024,Animation,Format and schedule
+is_comedy,-0.0002,0.00036,Comedy,Format and schedule
+prev_log_votes,-0.00145,0.00301,Votes per episode last season (log),Audience engagement
+is_drama,-0.0024,0.001,Drama,Format and schedule
+avg_runtime,-0.00248,0.00094,Episode length (min),Format and schedule
+n_episodes,-0.00526,0.00244,Episodes this season,Format and schedule

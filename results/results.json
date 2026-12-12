@@ -1,0 +1,166 @@
+{
+  "data": {
+    "seasons": "7,731",
+    "series": "1,729",
+    "decline_rate": "22.0%",
+    "train_seasons": "5,560",
+    "test_seasons": "2,171",
+    "train_decline_rate": "19.6%",
+    "test_decline_rate": "28.0%"
+  },
+  "models": [
+    {
+      "name": "Baseline: always 'no decline'",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "accuracy": 0.72,
+      "ap": null,
+      "best": false
+    },
+    {
+      "name": "Baseline: decline from season 3 on",
+      "precision": 0.291,
+      "recall": 0.824,
+      "f1": 0.43,
+      "accuracy": 0.388,
+      "ap": null,
+      "best": false
+    },
+    {
+      "name": "Logistic regression",
+      "precision": 0.328,
+      "recall": 0.669,
+      "f1": 0.44,
+      "accuracy": 0.524,
+      "ap": 0.357,
+      "best": false
+    },
+    {
+      "name": "Random forest",
+      "precision": 0.367,
+      "recall": 0.567,
+      "f1": 0.445,
+      "accuracy": 0.605,
+      "ap": 0.392,
+      "best": false
+    },
+    {
+      "name": "Gradient boosting",
+      "precision": 0.349,
+      "recall": 0.702,
+      "f1": 0.467,
+      "accuracy": 0.551,
+      "ap": 0.39,
+      "best": true
+    }
+  ],
+  "confusion": {
+    "tn": 771,
+    "fp": 793,
+    "fn": 181,
+    "tp": 426
+  },
+  "ablation": {
+    "labels": [
+      "Past ratings only",
+      "+ audience engagement",
+      "+ format and schedule",
+      "All predictors (+ behind the scenes)"
+    ],
+    "values": [
+      0.354,
+      0.363,
+      0.368,
+      0.39
+    ]
+  },
+  "bootstrap": [
+    {
+      "Comparison": "All vs all except behind the scenes",
+      "AP gain": 0.021,
+      "95% CI low": 0.005,
+      "95% CI high": 0.039,
+      "Share of resamples with gain > 0": 0.993
+    },
+    {
+      "Comparison": "All vs past ratings only",
+      "AP gain": 0.035,
+      "95% CI low": 0.012,
+      "95% CI high": 0.058,
+      "Share of resamples with gain > 0": 1.0
+    }
+  ],
+  "importance": [
+    {
+      "feature": "Rating change two seasons ago to last",
+      "value": 0.0309
+    },
+    {
+      "feature": "Main cast members lost",
+      "value": 0.0298
+    },
+    {
+      "feature": "Last season's avg rating",
+      "value": 0.027
+    },
+    {
+      "feature": "Share of writers returning",
+      "value": 0.0062
+    },
+    {
+      "feature": "Rating spread last season",
+      "value": 0.0048
+    },
+    {
+      "feature": "Series start year",
+      "value": 0.0044
+    },
+    {
+      "feature": "Change in episode length",
+      "value": 0.0038
+    },
+    {
+      "feature": "Trend within last season",
+      "value": 0.0038
+    },
+    {
+      "feature": "Season number",
+      "value": 0.0032
+    },
+    {
+      "feature": "Last finale vs season avg",
+      "value": 0.0029
+    }
+  ],
+  "decline_by_season": {
+    "labels": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8+"
+    ],
+    "values": [
+      0.154,
+      0.232,
+      0.226,
+      0.237,
+      0.254,
+      0.261,
+      0.245
+    ]
+  },
+  "figures": [
+    "figures/ablation.png",
+    "figures/confusion_pr.png",
+    "figures/correlations.png",
+    "figures/outcome.png",
+    "figures/pdp.png",
+    "figures/permutation_importance.png",
+    "figures/predictors.png"
+  ],
+  "pdp_image": "figures/pdp.png"
+}
